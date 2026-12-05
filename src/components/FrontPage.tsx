@@ -44,7 +44,7 @@ function Blurb({ Mention }: { Mention: ComponentType<MentionProps> }) {
   return (
     <>
       <h1>
-        Hi there! I&apos;m Pierce, ECE sophomore @ <Mention source="uoft">the University of Toronto</Mention> &amp;{" "}
+        Hi there! I&apos;m Pierce, ECE @ <Mention source="uoft">the University of Toronto</Mention> &amp;{" "}
         <Mention source="hackathons">hackathon enthusiast</Mention>.
       </h1>
       <p>
